@@ -24,7 +24,7 @@ export const botConfig = {
     activities: [
       {
         name: "Custom Status", // required by Discord API, not shown in the client
-        state: " :emoji_44: .gg/akatsukii",     // this is what people actually see
+        state: "🌀 .gg/akatsukii",     // this is what people actually see
         type: 4,               // Custom
       },
     ],
